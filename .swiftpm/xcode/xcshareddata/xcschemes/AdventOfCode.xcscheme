@@ -43,7 +43,7 @@
       </Testables>
    </TestAction>
    <LaunchAction
-      buildConfiguration = "Release"
+      buildConfiguration = "Debug"
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       launchStyle = "0"
@@ -58,18 +58,17 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "AdventOfCode"
             BuildableName = "AdventOfCode"
-            BlueprintName = "AdventOfCode"
             ReferencedContainer = "container:">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
          <CommandLineArgument
-            argument = "11"
+            argument = "01"
             isEnabled = "YES">
          </CommandLineArgument>
          <CommandLineArgument
             argument = "--benchmark"
-            isEnabled = "YES">
+            isEnabled = "NO">
          </CommandLineArgument>
       </CommandLineArguments>
    </LaunchAction>
