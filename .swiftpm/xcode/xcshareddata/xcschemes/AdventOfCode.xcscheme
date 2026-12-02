@@ -63,7 +63,7 @@
       </BuildableProductRunnable>
       <CommandLineArguments>
          <CommandLineArgument
-            argument = "01"
+            argument = "02"
             isEnabled = "YES">
          </CommandLineArgument>
          <CommandLineArgument
